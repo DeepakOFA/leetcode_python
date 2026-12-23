@@ -1,0 +1,10 @@
+class Solution:
+    def missingNumber(self, nums: list[int]) -> int:
+        nums.sort()
+        n = 0
+        while(n < len(nums)):
+            if(n != nums[n]):
+                return n
+            else:
+                n += 1
+        return n
